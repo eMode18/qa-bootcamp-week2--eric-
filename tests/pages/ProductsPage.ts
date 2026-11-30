@@ -6,10 +6,16 @@ export class ProductsPage {
   readonly page: Page;
   readonly sortDropdown: Locator;
   readonly productPrices: Locator;
+  readonly searchInput: Locator;
+  readonly searchButton: Locator;
+  readonly productNames: Locator;
 
   constructor(page: Page) {
     this.page = page;
     this.sortDropdown = page.getByRole("combobox", { name: "sort" });
+    this.searchInput = page.getByRole("textbox", { name: "Search" });
+    this.searchButton = page.getByRole("button", { name: "Search", exact: true });
+    this.productNames = page.getByRole("heading", { level: 5 });
     // Prices have no ARIA role of their own, so use the site's test id
     this.productPrices = page.locator('[data-test="product-price"]');
   }
@@ -21,6 +27,11 @@ export class ProductsPage {
   // option is the visible label, e.g. "Price (Low - High)"
   async sortBy(option: string) {
     await this.sortDropdown.selectOption({ label: option });
+  }
+
+  async searchFor(query: string) {
+    await this.searchInput.fill(query);
+    await this.searchButton.click();
   }
 
   // Returns the shown prices as numbers, e.g. "$3.55" -> 3.55

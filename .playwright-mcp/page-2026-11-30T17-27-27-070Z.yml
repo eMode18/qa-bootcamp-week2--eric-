@@ -1,0 +1,237 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practice Software Testing - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+        - button "Toggle navigation" [ref=e32] [cursor=pointer]
+  - generic [ref=e35]:
+    - generic [ref=e36]:
+      - heading "Practice Software Testing - Toolshop" [level=1] [ref=e37]
+      - paragraph [ref=e38]:
+        - img "Banner" [ref=e39]
+      - separator [ref=e40]
+      - generic [ref=e41]:
+        - text: Enjoyed testing this app? Level up with hands-on software testing courses.
+        - link "Explore courses" [ref=e44] [cursor=pointer]:
+          - /url: https://onlinecourses.testsmith.io/?utm_source=pst&utm_medium=homepage&utm_campaign=app_promo
+    - generic [ref=e45]:
+      - generic [ref=e46]:
+        - heading "Sort" [level=4] [ref=e47]
+        - separator [ref=e51]
+        - combobox "sort" [ref=e54]:
+          - option [selected]
+          - option "Name (A - Z)"
+          - option "Name (Z - A)"
+          - option "Price (High - Low)"
+          - option "Price (Low - High)"
+          - option "CO₂ Rating (A - E)"
+          - option "CO₂ Rating (E - A)"
+        - heading "Price Range" [level=4] [ref=e55]
+        - separator [ref=e59]
+        - generic "ngx-slider" [ref=e61]:
+          - slider "ngx-slider" [ref=e66] [cursor=pointer]
+          - slider "ngx-slider-max" [ref=e67] [cursor=pointer]
+          - generic [ref=e68]: "0"
+          - generic [ref=e69]: "200"
+          - generic [ref=e70]: "1"
+          - generic [ref=e71]: "100"
+        - heading "Search" [level=4] [ref=e73]
+        - separator [ref=e77]
+        - generic [ref=e79]:
+          - generic [ref=e80]: Search
+          - textbox "Search" [ref=e81]
+          - button "X" [ref=e82] [cursor=pointer]
+          - button "Search" [active] [ref=e83] [cursor=pointer]
+        - heading "Filters" [level=4] [ref=e84]
+        - separator [ref=e88]
+        - heading "By category:" [level=4] [ref=e89]
+        - group "Categories" [ref=e191]:
+          - generic [ref=e192]:
+            - generic [ref=e193]:
+              - checkbox "Hand Tools" [ref=e194]
+              - text: Hand Tools
+            - list [ref=e195]:
+              - group "Categories" [ref=e196]:
+                - generic [ref=e199]:
+                  - checkbox "Hammer" [ref=e200]
+                  - text: Hammer
+                - generic [ref=e202]:
+                  - checkbox "Hand Saw" [ref=e203]
+                  - text: Hand Saw
+                - generic [ref=e205]:
+                  - checkbox "Wrench" [ref=e206]
+                  - text: Wrench
+                - generic [ref=e208]:
+                  - checkbox "Screwdriver" [ref=e209]
+                  - text: Screwdriver
+                - generic [ref=e211]:
+                  - checkbox "Pliers" [ref=e212]
+                  - text: Pliers
+                - generic [ref=e214]:
+                  - checkbox "Chisels" [ref=e215]
+                  - text: Chisels
+                - generic [ref=e217]:
+                  - checkbox "Measures" [ref=e218]
+                  - text: Measures
+          - generic [ref=e219]:
+            - generic [ref=e220]:
+              - checkbox "Power Tools" [ref=e221]
+              - text: Power Tools
+            - list [ref=e222]:
+              - group "Categories" [ref=e223]:
+                - generic [ref=e226]:
+                  - checkbox "Grinder" [ref=e227]
+                  - text: Grinder
+                - generic [ref=e229]:
+                  - checkbox "Sander" [ref=e230]
+                  - text: Sander
+                - generic [ref=e232]:
+                  - checkbox "Saw" [ref=e233]
+                  - text: Saw
+                - generic [ref=e235]:
+                  - checkbox "Drill" [ref=e236]
+                  - text: Drill
+          - generic [ref=e237]:
+            - generic [ref=e238]:
+              - checkbox "Other" [ref=e239]
+              - text: Other
+            - list [ref=e240]:
+              - group "Categories" [ref=e241]:
+                - generic [ref=e244]:
+                  - checkbox "Tool Belts" [ref=e245]
+                  - text: Tool Belts
+                - generic [ref=e247]:
+                  - checkbox "Storage Solutions" [ref=e248]
+                  - text: Storage Solutions
+                - generic [ref=e250]:
+                  - checkbox "Workbench" [ref=e251]
+                  - text: Workbench
+                - generic [ref=e253]:
+                  - checkbox "Safety Gear" [ref=e254]
+                  - text: Safety Gear
+                - generic [ref=e256]:
+                  - checkbox "Fasteners" [ref=e257]
+                  - text: Fasteners
+        - heading "By brand:" [level=4] [ref=e92]
+        - group "Brands" [ref=e258]:
+          - generic [ref=e260]:
+            - checkbox "ForgeFlex Tools" [ref=e261]
+            - text: ForgeFlex Tools
+          - generic [ref=e263]:
+            - checkbox "MightyCraft Hardware" [ref=e264]
+            - text: MightyCraft Hardware
+        - heading "Sustainability:" [level=4] [ref=e95]
+        - group "Eco-Friendly Products" [ref=e96]:
+          - generic [ref=e99]:
+            - checkbox "Show only eco-friendly products" [ref=e100]
+            - text: Show only eco-friendly products
+      - generic [ref=e101]:
+        - 'heading "Searched for: pliers" [level=3] [ref=e437]'
+        - paragraph [ref=e438]: 4 products found for 'pliers'
+        - generic [ref=e265]:
+          - 'link "Combination Pliers Compare Combination Pliers CO₂: A B C D E $14.15" [ref=e266] [cursor=pointer]':
+            - /url: /product/01M8PPCXA6HD5809A4Q1GBCTP7
+            - generic [ref=e267]:
+              - img "Combination Pliers" [ref=e268]
+              - button "Compare" [ref=e269]
+            - generic [ref=e273]:
+              - heading "Combination Pliers" [level=5] [ref=e274]
+              - generic "A = most environmentally friendly, E = higher environmental impact" [ref=e275]:
+                - text: "CO₂:"
+                - generic [ref=e276]: A
+                - generic [ref=e277]: B
+                - generic [ref=e278]: C
+                - generic [ref=e279]: D
+                - generic [ref=e280]: E
+            - generic [ref=e281]: $14.15
+          - 'link "Pliers Compare Pliers CO₂: A B C D E $12.01" [ref=e283] [cursor=pointer]':
+            - /url: /product/01M8PPCXA8NJ4CJVT3NX8ZJ8BC
+            - generic [ref=e284]:
+              - img "Pliers" [ref=e285]
+              - button "Compare" [ref=e286]
+            - generic [ref=e290]:
+              - heading "Pliers" [level=5] [ref=e291]
+              - generic "A = most environmentally friendly, E = higher environmental impact" [ref=e292]:
+                - text: "CO₂:"
+                - generic [ref=e293]: A
+                - generic [ref=e294]: B
+                - generic [ref=e295]: C
+                - generic [ref=e296]: D
+                - generic [ref=e297]: E
+            - generic [ref=e298]: $12.01
+          - 'link "Long Nose Pliers Compare Long Nose Pliers CO₂: A B C D E Out of stock $14.24" [ref=e317] [cursor=pointer]':
+            - /url: /product/01M8PPCXAC51RJ1RP7A06YVYZX
+            - generic [ref=e318]:
+              - img "Long Nose Pliers" [ref=e319]
+              - button "Compare" [ref=e320]
+            - generic [ref=e324]:
+              - heading "Long Nose Pliers" [level=5] [ref=e325]
+              - generic "A = most environmentally friendly, E = higher environmental impact" [ref=e326]:
+                - text: "CO₂:"
+                - generic [ref=e327]: A
+                - generic [ref=e328]: B
+                - generic [ref=e329]: C
+                - generic [ref=e330]: D
+                - generic [ref=e331]: E
+            - generic [ref=e332]:
+              - generic [ref=e333]: Out of stock
+              - generic [ref=e334]: $14.24
+          - 'link "Slip Joint Pliers Compare Slip Joint Pliers CO₂: A B C D E $9.17" [ref=e335] [cursor=pointer]':
+            - /url: /product/01M8PPCXAEDN5HDHVTCTNNNFSY
+            - generic [ref=e336]:
+              - img "Slip Joint Pliers" [ref=e337]
+              - button "Compare" [ref=e338]
+            - generic [ref=e342]:
+              - heading "Slip Joint Pliers" [level=5] [ref=e343]
+              - generic "A = most environmentally friendly, E = higher environmental impact" [ref=e344]:
+                - text: "CO₂:"
+                - generic [ref=e345]: A
+                - generic [ref=e346]: B
+                - generic [ref=e347]: C
+                - generic [ref=e348]: D
+                - generic [ref=e349]: E
+            - generic [ref=e350]: $9.17
+  - contentinfo [ref=e152]:
+    - generic [ref=e154]:
+      - generic [ref=e155]: Learn & Explore
+      - generic [ref=e156]:
+        - link "Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more" [ref=e158] [cursor=pointer]:
+          - /url: https://onlinecourses.testsmith.io
+          - generic [ref=e161]:
+            - generic [ref=e162]: Learn Test Automation
+            - text: Hands-on courses for Playwright, Robot Framework, APIs and more
+        - link "API Spector Open-source API testing, mocking and contract testing" [ref=e164] [cursor=pointer]:
+          - /url: https://api-spector.dev
+          - generic [ref=e167]:
+            - generic [ref=e168]: API Spector
+            - text: Open-source API testing, mocking and contract testing
+        - link "GitHub Source code, issues and contributions" [ref=e170] [cursor=pointer]:
+          - /url: https://github.com/testsmith-io/practice-software-testing
+          - generic [ref=e173]:
+            - generic [ref=e174]: GitHub
+            - text: Source code, issues and contributions
+    - generic [ref=e175]:
+      - generic [ref=e176]:
+        - text: This is a DEMO application, used for software testing training purpose. |
+        - link "Privacy Policy" [ref=e177] [cursor=pointer]:
+          - /url: /privacy
+        - text: "| Banner photo by"
+        - link "Barn Images" [ref=e178] [cursor=pointer]:
+          - /url: https://unsplash.com/@barnimages
+        - text: "on"
+        - link "Unsplash" [ref=e179] [cursor=pointer]:
+          - /url: https://unsplash.com/photos/t5YUoHW6zRo
+        - text: .
+      - generic [ref=e180]: v2.5 | Built 2026-11-26 | Angular 20.0.5
+  - button "Open chat" [ref=e182] [cursor=pointer]
+  - button "Show live shop activity" [ref=e186] [cursor=pointer]
