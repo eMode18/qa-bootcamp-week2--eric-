@@ -1,0 +1,156 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - text: View the
+      - link "Documentation" [ref=f5e4] [cursor=pointer]:
+        - /url: https://testsmith-io.github.io/practice-software-testing/#/
+      - text: for this application.
+    - generic [ref=f5e5]:
+      - generic [ref=f5e7]:
+        - generic [ref=f5e8]: Practice Black Box Testing & Bug Hunting
+        - button "Testing Guide" [ref=f5e9] [cursor=pointer]
+        - button "🐛 Bug Hunting" [ref=f5e10] [cursor=pointer]
+      - navigation [ref=f5e11]:
+        - generic [ref=f5e12]:
+          - link "Practice Software Testing - Toolshop" [ref=f5e13] [cursor=pointer]:
+            - /url: /
+          - button "Toggle navigation" [expanded] [active] [ref=f5e32] [cursor=pointer]
+          - generic [ref=f5e174]:
+            - menubar "Main menu" [ref=f5e175]:
+              - menuitem [ref=f5e176]:
+                - link "Home" [ref=f5e177] [cursor=pointer]:
+                  - /url: /
+              - menuitem [ref=f5e178]:
+                - button "Categories" [ref=f5e179] [cursor=pointer]
+              - menuitem [ref=f5e180]:
+                - link "Contact" [ref=f5e181] [cursor=pointer]:
+                  - /url: /contact
+              - menuitem [ref=f5e182]:
+                - link "Sign in" [ref=f5e183] [cursor=pointer]:
+                  - /url: /auth/login
+              - menuitem [ref=f5e184]:
+                - link "cart" [ref=f5e185] [cursor=pointer]:
+                  - /url: /checkout
+                  - generic [ref=f5e189]: "3"
+            - button "Select language" [ref=f5e191] [cursor=pointer]: EN
+    - generic [ref=f5e35]:
+      - generic [ref=f5e79]:
+        - figure "Photo by Yasin Hasan on Unsplash." [ref=f5e81]:
+          - img "Slip Joint Pliers" [ref=f5e83]
+          - generic [ref=f5e84]:
+            - text: Photo by
+            - link "Yasin Hasan" [ref=f5e85] [cursor=pointer]:
+              - /url: https://unsplash.com/@yasin
+            - text: "on"
+            - link "Unsplash" [ref=f5e86] [cursor=pointer]:
+              - /url: https://unsplash.com/photos/dwlxTSpfKXg
+            - text: .
+        - generic [ref=f5e87]:
+          - heading "Slip Joint Pliers" [level=1] [ref=f5e88]
+          - paragraph [ref=f5e89]:
+            - generic "category" [ref=f5e90]: Pliers
+            - generic "brand" [ref=f5e91]: MightyCraft Hardware
+          - generic [ref=f5e92]: $9.17
+          - generic "A = most environmentally friendly, E = higher environmental impact" [ref=f5e94]:
+            - text: "CO₂:"
+            - generic [ref=f5e95]: A
+            - generic [ref=f5e96]: B
+            - generic [ref=f5e97]: C
+            - generic [ref=f5e98]: D
+            - generic [ref=f5e99]: E
+          - paragraph [ref=f5e100]: Adjustable slip joint pliers that feature a two-position pivot mechanism for switching between regular and wide jaw openings to accommodate different fastener sizes. The PVC-coated handles offer a comfortable, non-slip grip while the precisely machined jaws securely grasp round, flat, and hexagonal objects without slipping. Constructed from durable drop-forged carbon steel that has been heat-treated to withstand heavy daily use in professional environments. The curved jaw section grips pipes and cylindrical objects, while the flat front surface handles nuts, bolts, and sheet materials. A wire cutter integrated near the pivot handles light cutting tasks without reaching for a separate tool. Perfect for plumbing, automotive, HVAC, and general maintenance work where a single versatile gripping tool saves time.
+          - generic [ref=f5e101]:
+            - button "Decrease quantity" [ref=f5e102] [cursor=pointer]
+            - generic [ref=f5e106]: Quantity
+            - spinbutton "Quantity" [ref=f5e107]: "1"
+            - button "Increase quantity" [ref=f5e108] [cursor=pointer]
+          - generic [ref=f5e112]:
+            - button "Add to cart" [ref=f5e113] [cursor=pointer]
+            - button "Add to favourites" [ref=f5e117] [cursor=pointer]
+            - button "Compare" [ref=f5e121] [cursor=pointer]
+      - generic [ref=f5e126]:
+        - heading "Specifications" [level=3] [ref=f5e127]
+        - table [ref=f5e128]:
+          - rowgroup [ref=f5e129]:
+            - row [ref=f5e130]:
+              - cell "Handle Material" [ref=f5e131]
+              - cell "PVC" [ref=f5e132]
+            - row [ref=f5e133]:
+              - cell "Length" [ref=f5e134]
+              - cell "200mm" [ref=f5e135]
+            - row [ref=f5e136]:
+              - cell "Material" [ref=f5e137]
+              - cell "Carbon Steel" [ref=f5e138]
+            - row [ref=f5e139]:
+              - cell "Warranty" [ref=f5e140]
+              - cell "1years" [ref=f5e141]
+            - row [ref=f5e142]:
+              - cell "Weight" [ref=f5e143]
+              - cell "300g" [ref=f5e144]
+      - separator [ref=f5e36]
+      - generic [ref=f5e37]:
+        - heading "Related products" [level=2] [ref=f5e38]
+        - generic [ref=f5e146]:
+          - link [ref=f5e147] [cursor=pointer]:
+            - /url: /product/01M8PPCXA6HD5809A4Q1GBCTP7
+            - img "Combination Pliers" [ref=f5e149]
+            - generic [ref=f5e150]:
+              - heading "Combination Pliers" [level=5] [ref=f5e151]
+              - link "More information" [ref=f5e152]:
+                - /url: "#"
+          - link [ref=f5e153] [cursor=pointer]:
+            - /url: /product/01M8PPCXA8NJ4CJVT3NX8ZJ8BC
+            - img "Pliers" [ref=f5e155]
+            - generic [ref=f5e156]:
+              - heading "Pliers" [level=5] [ref=f5e157]
+              - link "More information" [ref=f5e158]:
+                - /url: "#"
+          - link [ref=f5e159] [cursor=pointer]:
+            - /url: /product/01M8PPCXABFKWHXCZG6CYVZ5K5
+            - img "Bolt Cutters" [ref=f5e161]
+            - generic [ref=f5e162]:
+              - heading "Bolt Cutters" [level=5] [ref=f5e163]
+              - link "More information" [ref=f5e164]:
+                - /url: "#"
+          - link [ref=f5e165] [cursor=pointer]:
+            - /url: /product/01M8PPCXAC51RJ1RP7A06YVYZX
+            - img "Long Nose Pliers" [ref=f5e167]
+            - generic [ref=f5e168]:
+              - heading "Long Nose Pliers" [level=5] [ref=f5e169]
+              - link "More information" [ref=f5e170]:
+                - /url: "#"
+    - contentinfo [ref=f5e40]:
+      - generic [ref=f5e42]:
+        - generic [ref=f5e43]: Learn & Explore
+        - generic [ref=f5e44]:
+          - link "Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more" [ref=f5e46] [cursor=pointer]:
+            - /url: https://onlinecourses.testsmith.io
+            - generic [ref=f5e49]:
+              - generic [ref=f5e50]: Learn Test Automation
+              - text: Hands-on courses for Playwright, Robot Framework, APIs and more
+          - link "API Spector Open-source API testing, mocking and contract testing" [ref=f5e52] [cursor=pointer]:
+            - /url: https://api-spector.dev
+            - generic [ref=f5e55]:
+              - generic [ref=f5e56]: API Spector
+              - text: Open-source API testing, mocking and contract testing
+          - link "GitHub Source code, issues and contributions" [ref=f5e58] [cursor=pointer]:
+            - /url: https://github.com/testsmith-io/practice-software-testing
+            - generic [ref=f5e61]:
+              - generic [ref=f5e62]: GitHub
+              - text: Source code, issues and contributions
+      - generic [ref=f5e63]:
+        - generic [ref=f5e64]:
+          - text: This is a DEMO application, used for software testing training purpose. |
+          - link "Privacy Policy" [ref=f5e65] [cursor=pointer]:
+            - /url: /privacy
+          - text: "| Banner photo by"
+          - link "Barn Images" [ref=f5e66] [cursor=pointer]:
+            - /url: https://unsplash.com/@barnimages
+          - text: "on"
+          - link "Unsplash" [ref=f5e67] [cursor=pointer]:
+            - /url: https://unsplash.com/photos/t5YUoHW6zRo
+          - text: .
+        - generic [ref=f5e68]: v2.5 | Built 2026-11-26 | Angular 20.0.5
+    - button "Open chat" [ref=f5e70] [cursor=pointer]
+    - button "Show live shop activity" [ref=f5e74] [cursor=pointer]
+  - alert "Product added to shopping cart." [ref=f5e172]
