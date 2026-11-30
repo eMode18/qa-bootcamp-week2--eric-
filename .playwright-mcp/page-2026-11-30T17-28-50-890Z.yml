@@ -1,0 +1,131 @@
+- generic [ref=f5e2]:
+  - generic [ref=f5e3]:
+    - text: View the
+    - link "Documentation" [ref=f5e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=f5e5]:
+    - generic [ref=f5e7]:
+      - generic [ref=f5e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=f5e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=f5e10] [cursor=pointer]
+    - navigation [ref=f5e11]:
+      - generic [ref=f5e12]:
+        - link "Practice Software Testing - Toolshop" [ref=f5e13] [cursor=pointer]:
+          - /url: /
+        - button "Toggle navigation" [expanded] [ref=f5e32] [cursor=pointer]
+        - generic [ref=f5e174]:
+          - menubar "Main menu" [ref=f5e175]:
+            - menuitem [ref=f5e176]:
+              - link "Home" [ref=f5e177] [cursor=pointer]:
+                - /url: /
+            - menuitem [ref=f5e178]:
+              - button "Categories" [ref=f5e179] [cursor=pointer]
+            - menuitem [ref=f5e180]:
+              - link "Contact" [ref=f5e181] [cursor=pointer]:
+                - /url: /contact
+            - menuitem [ref=f5e182]:
+              - link "Sign in" [ref=f5e183] [cursor=pointer]:
+                - /url: /auth/login
+            - menuitem [ref=f5e184]:
+              - link "cart" [active] [ref=f5e185] [cursor=pointer]:
+                - /url: /checkout
+                - generic [ref=f5e189]: "3"
+          - button "Select language" [ref=f5e191] [cursor=pointer]: EN
+  - generic [ref=f5e196]:
+    - list [ref=f5e198]:
+      - listitem:
+        - generic:
+          - generic: Cart
+          - generic: "1"
+      - listitem:
+        - generic:
+          - generic: Sign in
+          - generic: "2"
+      - listitem:
+        - generic:
+          - generic: Billing Address
+          - generic: "3"
+      - listitem:
+        - generic:
+          - generic: Payment
+          - generic: "4"
+    - generic [ref=f5e202]:
+      - table [ref=f5e203]:
+        - rowgroup [ref=f5e204]:
+          - row [ref=f5e205]:
+            - columnheader "Item" [ref=f5e206]
+            - columnheader "Quantity" [ref=f5e207]
+            - columnheader "Price" [ref=f5e208]
+            - columnheader "Total" [ref=f5e209]
+            - columnheader [ref=f5e210]
+        - rowgroup [ref=f5e211]:
+          - row [ref=f5e212]:
+            - cell "Combination Pliers" [ref=f5e213]
+            - cell [ref=f5e215]:
+              - spinbutton "Quantity for Combination Pliers" [ref=f5e217]: "1"
+            - cell "$14.15" [ref=f5e218]
+            - cell "$14.15" [ref=f5e219]
+            - cell [ref=f5e220]:
+              - generic [ref=f5e221] [cursor=pointer]
+          - row [ref=f5e225]:
+            - cell "Pliers" [ref=f5e226]
+            - cell [ref=f5e228]:
+              - spinbutton "Quantity for Pliers" [ref=f5e230]: "1"
+            - cell "$12.01" [ref=f5e231]
+            - cell "$12.01" [ref=f5e232]
+            - cell [ref=f5e233]:
+              - generic [ref=f5e234] [cursor=pointer]
+          - row [ref=f5e238]:
+            - cell "Slip Joint Pliers" [ref=f5e239]
+            - cell [ref=f5e241]:
+              - spinbutton "Quantity for Slip Joint Pliers" [ref=f5e243]: "1"
+            - cell "$9.17" [ref=f5e244]
+            - cell "$9.17" [ref=f5e245]
+            - cell [ref=f5e246]:
+              - generic [ref=f5e247] [cursor=pointer]
+        - rowgroup [ref=f5e251]:
+          - row [ref=f5e252]:
+            - cell [ref=f5e253]
+            - cell [ref=f5e254]
+            - cell [ref=f5e255]:
+              - strong [ref=f5e256]: Total
+            - cell "$35.33" [ref=f5e257]
+            - cell [ref=f5e258]
+      - generic [ref=f5e259]:
+        - button "Continue Shopping" [ref=f5e260] [cursor=pointer]
+        - button "Proceed to checkout" [ref=f5e261] [cursor=pointer]
+  - contentinfo [ref=f5e40]:
+    - generic [ref=f5e42]:
+      - generic [ref=f5e43]: Learn & Explore
+      - generic [ref=f5e44]:
+        - link "Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more" [ref=f5e46] [cursor=pointer]:
+          - /url: https://onlinecourses.testsmith.io
+          - generic [ref=f5e49]:
+            - generic [ref=f5e50]: Learn Test Automation
+            - text: Hands-on courses for Playwright, Robot Framework, APIs and more
+        - link "API Spector Open-source API testing, mocking and contract testing" [ref=f5e52] [cursor=pointer]:
+          - /url: https://api-spector.dev
+          - generic [ref=f5e55]:
+            - generic [ref=f5e56]: API Spector
+            - text: Open-source API testing, mocking and contract testing
+        - link "GitHub Source code, issues and contributions" [ref=f5e58] [cursor=pointer]:
+          - /url: https://github.com/testsmith-io/practice-software-testing
+          - generic [ref=f5e61]:
+            - generic [ref=f5e62]: GitHub
+            - text: Source code, issues and contributions
+    - generic [ref=f5e63]:
+      - generic [ref=f5e64]:
+        - text: This is a DEMO application, used for software testing training purpose. |
+        - link "Privacy Policy" [ref=f5e65] [cursor=pointer]:
+          - /url: /privacy
+        - text: "| Banner photo by"
+        - link "Barn Images" [ref=f5e66] [cursor=pointer]:
+          - /url: https://unsplash.com/@barnimages
+        - text: "on"
+        - link "Unsplash" [ref=f5e67] [cursor=pointer]:
+          - /url: https://unsplash.com/photos/t5YUoHW6zRo
+        - text: .
+      - generic [ref=f5e68]: v2.5 | Built 2026-11-26 | Angular 20.0.5
+  - button "Open chat" [ref=f5e70] [cursor=pointer]
+  - button "Show live shop activity" [ref=f5e74] [cursor=pointer]

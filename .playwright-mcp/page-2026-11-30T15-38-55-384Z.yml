@@ -1,0 +1,108 @@
+- generic [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - text: View the
+    - link "Documentation" [ref=f3e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=f3e5]:
+    - generic [ref=f3e7]:
+      - generic [ref=f3e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=f3e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=f3e10] [cursor=pointer]
+    - navigation [ref=f3e11]:
+      - generic [ref=f3e12]:
+        - link "Practice Software Testing - Toolshop" [ref=f3e13] [cursor=pointer]:
+          - /url: /
+        - button "Toggle navigation" [ref=f3e32] [cursor=pointer]
+  - generic [ref=f3e35]:
+    - generic [ref=f3e36]:
+      - heading "Practice Software Testing - Toolshop" [level=1] [ref=f3e37]
+      - paragraph [ref=f3e38]:
+        - img "Banner" [ref=f3e39]
+      - separator [ref=f3e40]
+      - generic [ref=f3e41]:
+        - text: Enjoyed testing this app? Level up with hands-on software testing courses.
+        - link "Explore courses" [ref=f3e44] [cursor=pointer]:
+          - /url: https://onlinecourses.testsmith.io/?utm_source=pst&utm_medium=homepage&utm_campaign=app_promo
+    - generic [ref=f3e45]:
+      - generic [ref=f3e46]:
+        - heading "Sort" [level=4] [ref=f3e47]
+        - separator [ref=f3e51]
+        - combobox "sort" [ref=f3e54]:
+          - option [selected]
+          - option "Name (A - Z)"
+          - option "Name (Z - A)"
+          - option "Price (High - Low)"
+          - option "Price (Low - High)"
+          - option "CO₂ Rating (A - E)"
+          - option "CO₂ Rating (E - A)"
+        - heading "Price Range" [level=4] [ref=f3e55]
+        - separator [ref=f3e59]
+        - generic "ngx-slider" [ref=f3e61]:
+          - slider "ngx-slider" [ref=f3e66] [cursor=pointer]
+          - slider "ngx-slider-max" [ref=f3e67] [cursor=pointer]
+          - generic [ref=f3e68]: "0"
+          - generic [ref=f3e69]: "200"
+          - generic [ref=f3e70]: "1"
+          - generic [ref=f3e71]: "100"
+        - heading "Search" [level=4] [ref=f3e73]
+        - separator [ref=f3e77]
+        - generic [ref=f3e79]:
+          - generic [ref=f3e80]: Search
+          - textbox "Search" [ref=f3e81]
+          - button "X" [ref=f3e82] [cursor=pointer]
+          - button "Search" [ref=f3e83] [cursor=pointer]
+        - heading "Filters" [level=4] [ref=f3e84]
+        - separator [ref=f3e88]
+        - heading "By category:" [level=4] [ref=f3e89]
+        - group "Categories"
+        - heading "By brand:" [level=4] [ref=f3e92]
+        - group "Brands"
+        - heading "Sustainability:" [level=4] [ref=f3e95]
+        - group "Eco-Friendly Products" [ref=f3e96]:
+          - generic [ref=f3e99]:
+            - checkbox "Show only eco-friendly products" [ref=f3e100]
+            - text: Show only eco-friendly products
+      - generic [ref=f3e102]:
+        - heading [level=5] [ref=f3e106]
+        - heading [level=5] [ref=f3e112]
+        - heading [level=5] [ref=f3e118]
+        - heading [level=5] [ref=f3e124]
+        - heading [level=5] [ref=f3e130]
+        - heading [level=5] [ref=f3e136]
+        - heading [level=5] [ref=f3e142]
+        - heading [level=5] [ref=f3e148]
+  - contentinfo [ref=f3e152]:
+    - generic [ref=f3e154]:
+      - generic [ref=f3e155]: Learn & Explore
+      - generic [ref=f3e156]:
+        - link "Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more" [ref=f3e158] [cursor=pointer]:
+          - /url: https://onlinecourses.testsmith.io
+          - generic [ref=f3e161]:
+            - generic [ref=f3e162]: Learn Test Automation
+            - text: Hands-on courses for Playwright, Robot Framework, APIs and more
+        - link "API Spector Open-source API testing, mocking and contract testing" [ref=f3e164] [cursor=pointer]:
+          - /url: https://api-spector.dev
+          - generic [ref=f3e167]:
+            - generic [ref=f3e168]: API Spector
+            - text: Open-source API testing, mocking and contract testing
+        - link "GitHub Source code, issues and contributions" [ref=f3e170] [cursor=pointer]:
+          - /url: https://github.com/testsmith-io/practice-software-testing
+          - generic [ref=f3e173]:
+            - generic [ref=f3e174]: GitHub
+            - text: Source code, issues and contributions
+    - generic [ref=f3e175]:
+      - generic [ref=f3e176]:
+        - text: This is a DEMO application, used for software testing training purpose. |
+        - link "Privacy Policy" [ref=f3e177] [cursor=pointer]:
+          - /url: /privacy
+        - text: "| Banner photo by"
+        - link "Barn Images" [ref=f3e178] [cursor=pointer]:
+          - /url: https://unsplash.com/@barnimages
+        - text: "on"
+        - link "Unsplash" [ref=f3e179] [cursor=pointer]:
+          - /url: https://unsplash.com/photos/t5YUoHW6zRo
+        - text: .
+      - generic [ref=f3e180]: v2.5 | Built 2026-11-26 | Angular 20.0.5
+  - button "Open chat" [ref=f3e182] [cursor=pointer]
+  - button "Show live shop activity" [ref=f3e186] [cursor=pointer]

@@ -1,0 +1,136 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: View the
+    - link "Documentation" [ref=e4] [cursor=pointer]:
+      - /url: https://testsmith-io.github.io/practice-software-testing/#/
+    - text: for this application.
+  - generic [ref=e5]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: Practice Black Box Testing & Bug Hunting
+      - button "Testing Guide" [ref=e9] [cursor=pointer]
+      - button "🐛 Bug Hunting" [ref=e10] [cursor=pointer]
+    - navigation [ref=e11]:
+      - generic [ref=e12]:
+        - link "Practice Software Testing - Toolshop" [ref=e13] [cursor=pointer]:
+          - /url: /
+        - button "Toggle navigation" [ref=e32] [cursor=pointer]
+  - generic [ref=e416]:
+    - generic [ref=e417]:
+      - figure "Photo by Helinton Fantin on Unsplash." [ref=e419]:
+        - img "Combination Pliers" [ref=e421]
+        - generic [ref=e422]:
+          - text: Photo by
+          - link "Helinton Fantin" [ref=e423] [cursor=pointer]:
+            - /url: https://unsplash.com/@fantin
+          - text: "on"
+          - link "Unsplash" [ref=e424] [cursor=pointer]:
+            - /url: https://unsplash.com/photos/W8BNwvOvW4M
+          - text: .
+      - generic [ref=e425]:
+        - heading "Combination Pliers" [level=1] [ref=e426]
+        - paragraph [ref=e427]:
+          - generic "category" [ref=e428]: Pliers
+          - generic "brand" [ref=e429]: ForgeFlex Tools
+        - generic [ref=e430]: $14.15
+        - generic "A = most environmentally friendly, E = higher environmental impact" [ref=e432]:
+          - text: "CO₂:"
+          - generic [ref=e433]: A
+          - generic [ref=e434]: B
+          - generic [ref=e435]: C
+          - generic [ref=e436]: D
+          - generic [ref=e437]: E
+        - paragraph [ref=e438]: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site.
+        - generic [ref=e439]:
+          - button "Decrease quantity" [ref=e440] [cursor=pointer]
+          - generic [ref=e444]: Quantity
+          - spinbutton "Quantity" [ref=e445]: "1"
+          - button "Increase quantity" [ref=e446] [cursor=pointer]
+        - generic [ref=e450]:
+          - button "Add to cart" [active] [ref=e451] [cursor=pointer]
+          - button "Add to favourites" [ref=e455] [cursor=pointer]
+          - button "Compare" [ref=e459] [cursor=pointer]
+    - generic [ref=e464]:
+      - heading "Specifications" [level=3] [ref=e465]
+      - table [ref=e466]:
+        - rowgroup [ref=e467]:
+          - row [ref=e468]:
+            - cell "Handle Material" [ref=e469]
+            - cell "Bi-component" [ref=e470]
+          - row [ref=e471]:
+            - cell "Length" [ref=e472]
+            - cell "200mm" [ref=e473]
+          - row [ref=e474]:
+            - cell "Material" [ref=e475]
+            - cell "Chrome Vanadium Steel" [ref=e476]
+          - row [ref=e477]:
+            - cell "Warranty" [ref=e478]
+            - cell "2years" [ref=e479]
+          - row [ref=e480]:
+            - cell "Weight" [ref=e481]
+            - cell "340g" [ref=e482]
+    - separator [ref=e483]
+    - generic [ref=e484]:
+      - heading "Related products" [level=2] [ref=e485]
+      - generic [ref=e487]:
+        - link [ref=e488] [cursor=pointer]:
+          - /url: /product/01M8PSTXS4S7SR2T596B2EXDA9
+          - img "Pliers" [ref=e490]
+          - generic [ref=e491]:
+            - heading "Pliers" [level=5] [ref=e492]
+            - link "More information" [ref=e493]:
+              - /url: "#"
+        - link [ref=e494] [cursor=pointer]:
+          - /url: /product/01M8PSTXSBPGTF86KX56J9DA6P
+          - img "Bolt Cutters" [ref=e496]
+          - generic [ref=e497]:
+            - heading "Bolt Cutters" [level=5] [ref=e498]
+            - link "More information" [ref=e499]:
+              - /url: "#"
+        - link [ref=e500] [cursor=pointer]:
+          - /url: /product/01M8PSTXSEN8V9X6FF5V4YGTX4
+          - img "Long Nose Pliers" [ref=e502]
+          - generic [ref=e503]:
+            - heading "Long Nose Pliers" [level=5] [ref=e504]
+            - link "More information" [ref=e505]:
+              - /url: "#"
+        - link [ref=e506] [cursor=pointer]:
+          - /url: /product/01M8PSTXSJ03B8GSEDXA32MN7B
+          - img "Slip Joint Pliers" [ref=e508]
+          - generic [ref=e509]:
+            - heading "Slip Joint Pliers" [level=5] [ref=e510]
+            - link "More information" [ref=e511]:
+              - /url: "#"
+  - contentinfo [ref=e35]:
+    - generic [ref=e37]:
+      - generic [ref=e38]: Learn & Explore
+      - generic [ref=e39]:
+        - link "Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more" [ref=e41] [cursor=pointer]:
+          - /url: https://onlinecourses.testsmith.io
+          - generic [ref=e44]:
+            - generic [ref=e45]: Learn Test Automation
+            - text: Hands-on courses for Playwright, Robot Framework, APIs and more
+        - link "API Spector Open-source API testing, mocking and contract testing" [ref=e47] [cursor=pointer]:
+          - /url: https://api-spector.dev
+          - generic [ref=e50]:
+            - generic [ref=e51]: API Spector
+            - text: Open-source API testing, mocking and contract testing
+        - link "GitHub Source code, issues and contributions" [ref=e53] [cursor=pointer]:
+          - /url: https://github.com/testsmith-io/practice-software-testing
+          - generic [ref=e56]:
+            - generic [ref=e57]: GitHub
+            - text: Source code, issues and contributions
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - text: This is a DEMO application, used for software testing training purpose. |
+        - link "Privacy Policy" [ref=e60] [cursor=pointer]:
+          - /url: /privacy
+        - text: "| Banner photo by"
+        - link "Barn Images" [ref=e61] [cursor=pointer]:
+          - /url: https://unsplash.com/@barnimages
+        - text: "on"
+        - link "Unsplash" [ref=e62] [cursor=pointer]:
+          - /url: https://unsplash.com/photos/t5YUoHW6zRo
+        - text: .
+      - generic [ref=e63]: v2.5 | Built 2026-11-26 | Angular 20.0.5
+  - button "Open chat" [ref=e65] [cursor=pointer]
+  - button "Show live shop activity" [ref=e69] [cursor=pointer]
