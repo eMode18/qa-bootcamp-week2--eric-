@@ -11,6 +11,9 @@ test("GET /products returns the first page of products with their key fields", a
 
   const body = await response.json();
 
+  // Products live in "data"; check it is an array first so a wrong shape fails with a clear message
+  expect(Array.isArray(body.data)).toBe(true);
+
   // The list is paginated: page 1, with no more items than the page size
   expect(body.current_page).toBe(1);
   expect(body.data.length).toBeGreaterThan(0);
