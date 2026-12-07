@@ -57,7 +57,7 @@ Test: [tests/drill/save-message.spec.ts](tests/drill/save-message.spec.ts), agai
 
 | Version | Runs | Passed | Failed |
 |---------|------|--------|--------|
-| Unfixed: click Save, wait 500 ms, read the message once, plain `toBe` check | 20 | 10 | 10 |
+| Unfixed: click Save, wait 500 ms, read the message once, plain `toBe` check | 20 | 11 | 9 |
 | Fixed: `await expect(status).toHaveText("Saved")` | 20 | 20 | 0 |
 
 Two failure messages from the unfixed run:
