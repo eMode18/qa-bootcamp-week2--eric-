@@ -16,4 +16,9 @@ test("EW-11: products are sorted from lowest to highest price", async ({ page })
 
   // The list reloads after sorting, so keep checking until it is in ascending order
   await expect.poll(async () => isAscending(await productsPage.prices())).toBe(true);
+
+  // A list that failed to load can't pass: it must have several prices, in ascending order
+  const prices = await productsPage.prices();
+  expect(prices.length).toBeGreaterThan(1);
+  expect(prices).toEqual([...prices].sort((a, b) => a - b));
 });
