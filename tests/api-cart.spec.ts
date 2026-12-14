@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 
-// Full API address: baseURL in playwright.config.ts points at the UI site, not the API
-const API = "https://api.practicesoftwaretesting.com";
+// baseURL in playwright.config.ts points at the UI site, so the API address comes from .env
+const API = process.env.TOOLSHOP_API_URL ?? "https://api.practicesoftwaretesting.com";
 
 test.describe("Carts API", () => {
   // Id of a cart created by the current test, so afterEach can delete it
