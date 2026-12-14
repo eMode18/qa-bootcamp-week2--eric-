@@ -17,6 +17,8 @@ test("C3 Sort by price", async ({ page }) => {
   // Page 1: the list reloads after sorting, so retry until it is cheapest first
   await expect.poll(async () => isAscending(await productsPage.prices())).toBe(true);
   const page1Prices = await productsPage.prices();
+  // A list that failed to load can't pass: page 1 must have several prices
+  expect(page1Prices.length).toBeGreaterThan(1);
   const page1Highest = page1Prices[page1Prices.length - 1];
 
   // Page 2 must carry on from page 1, which proves the whole list is sorted,
@@ -28,4 +30,6 @@ test("C3 Sort by price", async ({ page }) => {
       return isAscending(page2Prices) && page2Prices[0] >= page1Highest;
     })
     .toBe(true);
+  // Page 2 must have several prices too
+  expect((await productsPage.prices()).length).toBeGreaterThan(1);
 });

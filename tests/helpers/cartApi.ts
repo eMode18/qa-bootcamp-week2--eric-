@@ -1,7 +1,7 @@
 import { expect, type APIRequestContext } from "@playwright/test";
 
-// Full API address: baseURL in playwright.config.ts points at the UI site, not the API
-export const API = "https://api.practicesoftwaretesting.com";
+// baseURL in playwright.config.ts points at the UI site, so the API address comes from .env
+export const API = process.env.TOOLSHOP_API_URL ?? "https://api.practicesoftwaretesting.com";
 
 // Product ids change when the demo data is reset, so look one up instead of hard-coding it
 export async function firstProductId(request: APIRequestContext): Promise<string> {
