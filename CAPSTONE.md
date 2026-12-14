@@ -120,7 +120,7 @@ C4, after I changed it to expect quantity 3. The trace showed the failing step (
 
 ## Loom walkthrough
 
-Link: _(paste the Loom link here after recording)_
+Link: _()_
 
 What the video covers (about 3 minutes):
 
